@@ -1,0 +1,14 @@
+nombre,descripcion,cantidad,id_aula,estado
+Proyector,Proyector HD 1080p,5,1,Bueno
+Sillas,Sillas ergonómicas,30,1,Bueno
+Mesas,Mesas escolares dobles,15,1,Bueno
+Pizarra Digital,Pizarra interactiva táctil,1,2,Bueno
+Ordenadores,PC de sobremesa Intel i5,20,2,Bueno
+Microscopios,Microscopio óptico avanzado,10,3,Bueno
+Balanzas,Balanza digital precisión,5,3,Regular
+Reactivos,Set completo reactivos químicos,15,3,Bueno
+Tablets,Tablet Android 10 pulgadas,25,4,Bueno
+Auriculares,Auriculares con micrófono,30,4,Regular
+Instrumentos Musicales,Guitarras acústicas,8,,Bueno
+Balones,Balones de baloncesto,15,,Bueno
+Material Deportivo,Set completo atletismo,1,,Bueno
